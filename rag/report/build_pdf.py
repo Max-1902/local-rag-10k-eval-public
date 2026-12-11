@@ -23,7 +23,7 @@ FIG = RAG / "report" / "figures"
 OUT = ROOT / "Local-RAG-10K-Eval-Report.pdf"
 AUTHOR = "Maximilian Wojciechowski"
 DATE = "October 2026 (revised November 2026)"
-REPO = "github.com/Max-1902/local-rag-10k-eval"
+REPO = "github.com/Max-1902/local-rag-10k-eval-public"
 N = json.loads((RAG / "report" / "numbers.json").read_text())
 
 BODY = ParagraphStyle("body", fontName="Times-Roman", fontSize=10.5, leading=13.6, alignment=TA_JUSTIFY, spaceAfter=6)
